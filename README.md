@@ -2,11 +2,9 @@
 
 An end-to-end retail analytics pipeline and interactive BI dashboard built with **Python, SQLite, SQL, and Streamlit**. Designed to transform 541,000+ raw e-commerce transactions from the UCI Online Retail dataset into executive KPIs, RFM customer cohorts, and high-lift product bundle recommendations.
 
-<!--
-Uncomment these lines once you add screenshots to an `assets/` folder:
+
 ![Executive Overview](assets/executive_overview.png)
 ![Customer Segmentation](assets/rfm_segmentation.png)
--->
 
 ---
 
